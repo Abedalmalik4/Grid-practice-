@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-rows: 100px 1fr;
+    min-height: 100vh;
+}
+
+.sidebar{
+    grid-column: 1;
+    grid-row: 1 / 3;
+    background-color: #4333cf;
+    overflow-x: hidden;
+    padding: 10px;
+}
+
+.header{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    grid-column: 2;
+    grid-row: 1;
+    padding: 16px 24px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.main-content{
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background-color: #8a8a89;
+
+}
+
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #949b55;
+    padding: 20px;
+    border: 1px solid black;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+
+.navigation{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 24px;
+    background-color: #4333cf;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.nav-item:hover,
+.nav-item:focus-visible {
+    background-color: rgb(255 255 255 / 15%);
+}
+
+.nav-item img,
+.nav-icon-placeholder {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.nav-icon-placeholder {
+    display: inline-block;
+}
+
+.nav-spacer {
+    height: 20px;
+}
+
+
+.search-bar{
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    width: 200px;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.profile{
+    grid-column: 2/ 3;
+    grid-row: 1/ 2;
+    background-color: #dd9c9c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.projects{
+    display: grid;
+    
+    background-color: #8a8a89;
+}
+
+
+.profile img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
